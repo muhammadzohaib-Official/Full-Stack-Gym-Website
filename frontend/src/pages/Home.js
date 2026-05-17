@@ -48,7 +48,7 @@ const Home = () => {
           <div className="hero-text">
             <div className="hero-badge">
               <span className="hero-badge-dot"></span>
-              #1 Gym in the City — 2025 Award Winner
+              Best Gym in the City
             </div>
 
             <h1 className="hero-title">
